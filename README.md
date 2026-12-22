@@ -87,6 +87,69 @@ ORDER BY bound DESC
 The upper bound is an algorithm's running time; the lower bound holds only under SETH or NP
 hardness, and nothing bridges the two. The gap's verdict is the page's own words, read by a rule.
 
+## Three more questions
+
+With the two above, five questions and their answers. Each is from the release snapshot
+(`snapshots/`, built from this commit) loaded into Samyama Graph v1.20.0.
+
+> *"Which systems do the most problem pages name as the state of the art?"*
+
+```cypher
+MATCH (p:Problem)-[:STATE_OF_ART]->(s:System)
+RETURN s.name AS system, count(DISTINCT p) AS problems
+ORDER BY problems DESC, system LIMIT 5
+```
+
+| system | problems |
+|---|---:|
+| PostgreSQL | 104 |
+| SQL Server | 88 |
+| Snowflake | 85 |
+| DuckDB | 72 |
+| CockroachDB | 64 |
+
+Read from each page's state-of-the-art section: the systems a page names as today's best
+attempt, not a ranking of the systems.
+
+> *"Which institutions are named as working on the most open problems?"*
+
+```cypher
+MATCH (i:Institution)-[:ACTIVE_ON]->(p:Problem)
+WHERE p.status = 'open'
+RETURN i.name AS institution, count(DISTINCT p) AS open_problems
+ORDER BY open_problems DESC, institution LIMIT 5
+```
+
+| institution | open_problems |
+|---|---:|
+| Carnegie Mellon University | 99 |
+| MIT | 97 |
+| Microsoft | 73 |
+| TU Munich | 61 |
+| UC Berkeley | 33 |
+
+Read from each page's current-research section; 450 of the 1,053 problems are `open`.
+
+> *"Which topics hold the most problems, and how many of them are open?"*
+
+```cypher
+MATCH (p:Problem)-[:IN_TOPIC]->(t:Topic)
+RETURN t.name AS topic, count(p) AS problems,
+       count(CASE WHEN p.status = 'open' THEN 1 END) AS open
+ORDER BY problems DESC, topic LIMIT 5
+```
+
+| topic | problems | open |
+|---|---:|---:|
+| NoSQL & Key-Value Stores | 31 | 14 |
+| Query Optimization | 31 | 15 |
+| Temporal Databases | 31 | 15 |
+| Approximate Query Processing | 30 | 13 |
+| Benchmarking, Testing & Verification | 30 | 10 |
+
+The other problems are `partially-solved` (369), `empirically-open` (227) or
+`solved-but-impractical` (7).
+
 ---
 
 ## Quick start
