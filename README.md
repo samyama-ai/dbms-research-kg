@@ -89,8 +89,9 @@ hardness, and nothing bridges the two. The gap's verdict is the page's own words
 
 ## Three more questions
 
-With the two above, five questions and their answers. Each is from the release snapshot
-(`snapshots/`, built from this commit) loaded into Samyama Graph v1.20.0.
+With the two above, five questions and their answers. Each is from the snapshot
+`snapshots/dbms-research-kg.sgsnap` (sha256 `89c8c6ca89d8`, exported 2026-12-15 from `main` at
+`78c1486`; see its `manifest.json`) loaded into Samyama Graph v1.20.0.
 
 > *"Which systems do the most problem pages name as the state of the art?"*
 
