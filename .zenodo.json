@@ -11,7 +11,7 @@
  ],
  "title": "DBMS Research Open-Problems Knowledge Graph",
  "upload_type": "dataset",
- "description": "<p>The 1,053 open problems of database systems research as a property graph: for each problem, its topic and status, the best-known bounds and the model each holds in, the papers it rests on, who is working on it, the systems and algorithms at the state of the art, and the future work that would close it. 20,211 nodes and 53,721 edges.</p><p>This deposit is release v1.0 as published on Hugging Face (VaidhyaMegha/dbms-research-kg, revision 1c432a34ba81): the node and edge CSVs, a Samyama Graph snapshot (dbms-research-kg.sgsnap) and its manifest.json, byte for byte, with a MANIFEST.sha256 listing every file's SHA-256 and size. The loader that rebuilds the graph from its sources is at https://github.com/samyama-ai/dbms-research-kg.</p>",
+ "description": "<p>The 1,053 open problems of database systems research as a property graph: for each problem, its topic and status, the best-known bounds and the model each holds in, the papers it rests on, who is working on it, the systems and algorithms at the state of the art, and the future work that would close it. 20,211 nodes and 53,721 edges.</p><p>This deposit is release v1.0 as published on Hugging Face (VaidhyaMegha/dbms-research-kg, revision 1c432a34ba81): the node and edge CSVs, a Samyama Graph snapshot (dbms-research-kg.sgsnap) and its manifest.json, byte for byte, with a MANIFEST.sha256 listing every file's SHA-256 (sizes are in the Zenodo file list). The loader that rebuilds the graph from its sources is at https://github.com/samyama-ai/dbms-research-kg.</p>",
  "creators": [
   {
    "name": "Chippada, Krithi",
