@@ -348,6 +348,31 @@ tests/               pytest
 Details are in [`docs/data-provenance.md`](docs/data-provenance.md) and
 [`docs/engine-notes.md`](docs/engine-notes.md).
 
+## How to cite
+
+If you use this knowledge graph, cite the release you used. This is release v1.0, published
+on Hugging Face at a pinned revision. [`CITATION.cff`](CITATION.cff) carries the same metadata in
+machine-readable form, and GitHub's "Cite this repository" button reads it.
+
+```bibtex
+@misc{dbms_research_kg_2026,
+  title        = {{DBMS Research Open-Problems Knowledge Graph}},
+  author       = {Chippada, Krithi},
+  year         = {2026},
+  version      = {1.0},
+  publisher    = {Hugging Face},
+  howpublished = {\url{https://huggingface.co/datasets/VaidhyaMegha/dbms-research-kg/tree/1c432a34ba8175ce5ce39389bbc632d5c2dc4169}},
+  note         = {Loader: \url{https://github.com/samyama-ai/dbms-research-kg}}
+}
+```
+
+**DOI: to be added once minted.** Release v1.0 is being deposited on Zenodo with its data
+files and a SHA-256 manifest. The DOI goes into this section and into `CITATION.cff` once the
+deposit is published; until then, cite the pinned revision above.
+
+Credit the upstream data as well. Source: DBMS Research catalog, samyama-ai/dbms_research, CC
+BY 4.0.
+
 ## License
 
 Apache 2.0 for the code. The data is not covered by this licence: the catalog is CC BY 4.0.

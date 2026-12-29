@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this knowledge graph, please cite it as below. README.md's How to cite section has details."
+title: "DBMS Research Open-Problems Knowledge Graph"
+type: dataset
+version: "1.0"
+date-released: "2026-10-23"
+authors:
+  - family-names: "Chippada"
+    given-names: "Krithi"
+    affiliation: "Samyama"
+license: CC-BY-4.0
+repository-code: "https://github.com/samyama-ai/dbms-research-kg"
+repository-artifact: "https://huggingface.co/datasets/VaidhyaMegha/dbms-research-kg/tree/1c432a34ba8175ce5ce39389bbc632d5c2dc4169"
+abstract: "The 1,053 open problems of database systems research as a property graph: for each problem, its topic and status, the best-known bounds and the model each holds in, the papers it rests on, who is working on it, the systems and algorithms at the state of the art, and the future work that would close it. 20,211 nodes and 53,721 edges."
+keywords:
+  - "knowledge-graph"
+  - "samyama"
+  - "property-graph"
+  - "database systems"
+  - "open problems"
+  - "research catalog"
+# The Zenodo DOI for release v1.0 is added here once the deposit is published (KG-06).
