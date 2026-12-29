@@ -7,7 +7,7 @@ date-released: "2026-10-23"
 authors:
   - family-names: "Chippada"
     given-names: "Krithi"
-    affiliation: "Samyama"
+    affiliation: "VaidhyaMegha Private Limited"
 license: CC-BY-4.0
 repository-code: "https://github.com/samyama-ai/dbms-research-kg"
 repository-artifact: "https://huggingface.co/datasets/VaidhyaMegha/dbms-research-kg/tree/1c432a34ba8175ce5ce39389bbc632d5c2dc4169"
