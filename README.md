@@ -217,6 +217,51 @@ against the manifest. The snapshot holds the catalog's text and falls under its 
 
 ## Schema
 
+<!-- schema:begin -->
+<!-- samyama schema dbms-research-kg.sgsnap | Samyama Graph v1.20.0 | sha256 6386dd724eaaf22aa73622313fbb97641362c888912ed80056ecffb3342a0772 | 2026-12-24 -->
+```mermaid
+graph LR
+    Algorithm["Algorithm<br/>585"]
+    Bound["Bound<br/>2106"]
+    ComputationModel["ComputationModel<br/>16"]
+    Concept["Concept<br/>90"]
+    DataSource["DataSource<br/>1"]
+    FutureDirection["FutureDirection<br/>3825"]
+    Gap["Gap<br/>1053"]
+    Institution["Institution<br/>82"]
+    Paper["Paper<br/>2679"]
+    Person["Person<br/>4454"]
+    Problem["Problem<br/>1053"]
+    ResearchDirection["ResearchDirection<br/>2496"]
+    System["System<br/>982"]
+    TaxonomyTerm["TaxonomyTerm<br/>77"]
+    Topic["Topic<br/>35"]
+    Venue["Venue<br/>677"]
+    Algorithm -->|"CLASSIFIED_AS (585)"| TaxonomyTerm
+    Bound -->|"IN_MODEL (1953)"| ComputationModel
+    ComputationModel -->|"CLASSIFIED_AS (16)"| TaxonomyTerm
+    Concept -->|"GENERALIZES (31)"| Concept
+    Institution -->|"ACTIVE_ON (2000)"| Problem
+    Paper -->|"APPEARED_AT (2609)"| Venue
+    Paper -->|"AUTHORED_BY (7000)"| Person
+    Person -->|"ACTIVE_ON (3536)"| Problem
+    Person -->|"AFFILIATED_WITH (429)"| Institution
+    Problem -->|"CITES (6157)"| Paper
+    Problem -->|"CLASSIFIED_AS (2106)"| TaxonomyTerm
+    Problem -->|"CLOSING_REQUIRES (3825)"| FutureDirection
+    Problem -->|"FROM_SOURCE (1053)"| DataSource
+    Problem -->|"HAS_BOUND (2106)"| Bound
+    Problem -->|"HAS_GAP (1053)"| Gap
+    Problem -->|"HAS_RESEARCH (2496)"| ResearchDirection
+    Problem -->|"IN_TOPIC (1053)"| Topic
+    Problem -->|"RELATED_TO (8686)"| Problem
+    Problem -->|"RESTS_ON (1987)"| Concept
+    Problem -->|"STATE_OF_ART (910)"| Algorithm
+    Problem -->|"STATE_OF_ART (3148)"| System
+    System -->|"CLASSIFIED_AS (982)"| TaxonomyTerm
+```
+<!-- schema:end -->
+
 **16 node labels** -- Problem, Topic, Paper, Person, Venue, Institution, Concept, Algorithm, System,
 Bound, ComputationModel, Gap, ResearchDirection, FutureDirection, DataSource, TaxonomyTerm
 
