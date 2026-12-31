@@ -1,0 +1,51 @@
+{
+ "_comment": [
+  "Zenodo deposit metadata for dbms-research-kg release v1.0 (KG-06). Prepared 2026-12-29.",
+  "The deposit carries the data, not only the source: the files of the pinned Hugging Face",
+  "revision in related_identifiers, plus a MANIFEST.sha256 of them. It is made from",
+  "the organisation's Zenodo account, not by the GitHub-release integration, which archives",
+  "source only.",
+  "ORCIDs are listed only for creators who have given one; the others can be added by a",
+  "metadata edit after the deposit. The deposit itself is made and published by a person.",
+  "The relation to the Hugging Face revision is isDerivedFrom, not isIdenticalTo: the deposit",
+  "holds that revision's files byte for byte, plus MANIFEST.sha256, with folders flattened in",
+  "the file names, so the two file sets are not the same.",
+  "Creators are the people whose commits built the graph, read from this repository's history; confirm the list before the deposit."
+ ],
+ "title": "DBMS Research Open-Problems Knowledge Graph",
+ "upload_type": "dataset",
+ "description": "<p>The 1,053 open problems of database systems research as a property graph: for each problem, its topic and status, the best-known bounds and the model each holds in, the papers it rests on, who is working on it, the systems and algorithms at the state of the art, and the future work that would close it. 20,211 nodes and 53,721 edges.</p><p>This deposit is release v1.0 as published on Hugging Face (VaidhyaMegha/dbms-research-kg, revision 1c432a34ba81): the node and edge CSVs, a Samyama Graph snapshot (dbms-research-kg.sgsnap) and its manifest.json, byte for byte, with a MANIFEST.sha256 listing every file's SHA-256 (sizes are in the Zenodo file list). The loader that rebuilds the graph from its sources is at https://github.com/samyama-ai/dbms-research-kg.</p>",
+ "creators": [
+  {
+   "name": "Chippada, Krithi",
+   "affiliation": "VaidhyaMegha Private Limited"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "1.0",
+ "publication_date": "2026-10-23",
+ "keywords": [
+  "knowledge-graph",
+  "samyama",
+  "property-graph",
+  "database systems",
+  "open problems",
+  "research catalog"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://huggingface.co/datasets/VaidhyaMegha/dbms-research-kg/tree/1c432a34ba8175ce5ce39389bbc632d5c2dc4169",
+   "relation": "isDerivedFrom",
+   "scheme": "url",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/samyama-ai/dbms-research-kg",
+   "relation": "isSupplementedBy",
+   "scheme": "url",
+   "resource_type": "software"
+  }
+ ],
+ "notes": "Data licence: CC BY 4.0, from the DBMS Research catalog. The loader code in the GitHub repository is Apache-2.0, which does not cover the data. Attribution: Source: DBMS Research catalog, samyama-ai/dbms_research, CC BY 4.0."
+}
